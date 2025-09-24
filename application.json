@@ -1,0 +1,11 @@
+{
+    "career_application": {
+      "name": "Abby Weinreb",
+      "email": "career@abbyweinreb.com",
+      "role": "Junior Web Developer",
+      "notes": "Fullstack Software Engineer, forward leaning. I chose a music api (Tone.js) because I'm a musician and I thought it would be fun to map things like coordinates to notes",
+      "submission_url":"https://app.abby-weinreb.workers.dev/",
+      "portfolio_url": "https://abbyweinreb.com",
+      "resume_url": "https://drive.google.com/file/d/1hOeq28uasR0BHF_2bbgzpYBDe-DkPuny/view?usp=sharing"
+    }
+}
